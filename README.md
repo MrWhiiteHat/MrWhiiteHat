@@ -22,7 +22,7 @@
 <table>
   <tr>
     <td valign="top" width="55%">
-      <p>Cybersecurity researcher and AI engineer building LLM-powered security tools, autonomous AI agents, and full-stack applications.</p>
+      <p>I'm Sadashiba Sarangi (MrWhiiteHat), a Computer Science and Engineering student and cybersecurity researcher focused on application security, Android/mobile security testing, AI-driven security automation, and autonomous AI agents. I build practical tools combining program analysis, RAG, and LLM reasoning.</p>
       <table>
         <tr>
           <td>📍 <b>Location</b></td>
@@ -42,7 +42,7 @@
         </tr>
         <tr>
           <td>💬 <b>Ask me about</b></td>
-          <td>Mobile security, RAG pipelines, AI agents</td>
+          <td>Application security, Android security testing, RAG pipelines, LLM security, AI agents</td>
         </tr>
       </table>
     </td>
@@ -218,7 +218,7 @@ class MrWhiteHat:
 
   [![GitHub](https://img.shields.io/badge/GitHub-MrWhiiteHat-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/MrWhiiteHat)
   &nbsp;
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadashiba-sarangi/)
   &nbsp;
   [![Email](https://img.shields.io/badge/Email-kanhasarangi39@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kanhasarangi39@gmail.com)
   &nbsp;
